@@ -1,0 +1,70 @@
+# ─────────────────────────────────────────────────────────────
+#  TALKS, TEACHING & ENGAGEMENTS — newest shown first (by date).
+#  date: "YYYY-MM-DD", "YYYY-MM" or just "YYYY"
+#  *word* = italics (for species names)
+#  kind: "conference", "talk", "poster", "teaching", "outreach", "fieldwork",
+#        "review" or "service"
+# ─────────────────────────────────────────────────────────────
+
+#  To add an entry: copy an existing block and paste it at the top,
+#  then change the details.
+
+- date: "2025"
+  kind: "conference"
+  title: "Fairyscape project: Preventing extinction of high-latitude fairy shrimps"
+  where: "The Crustacean Society Summer Meeting, Sorbonne University, France"
+  url: ""
+
+- date: "2025"
+  kind: "conference"
+  title: "Phylogenetic and phylogeographic studies of *Clibanarius* species in the Eastern Atlantic and Mediterranean Sea"
+  where: "The Crustacean Society Summer Meeting, Sorbonne University, France"
+  url: ""
+
+- date: "2025"
+  kind: "conference"
+  title: "Abundance of natural areas as drivers of gene flow in passively dispersed invertebrates across heterogeneous landscapes"
+  where: "7th National Conference of the Norwegian Ecological Society (Nordic Society Oikos), Norway"
+  url: ""
+
+- date: "2023"
+  kind: "conference"
+  title: "Assessing land cover influence on dispersal and connectivity between Iberian populations of *Chirocephalus diaphanus* (Branchiopoda: Anostraca)"
+  where: "V Iberian Congress of Biological Systematics (CISA), Museo Nacional de Ciencias Naturales, Spain"
+  url: ""
+
+- date: "2023"
+  kind: "talk"
+  title: "Conservation genomics of anostracans, the magical inhabitants of wetlands"
+  where: "Workshop: High-latitude freshwater ecosystems in a changing environment, Nord University, Norway"
+  url: ""
+
+- date: "2023"
+  kind: "conference"
+  title: "High effective population size and strong genetic structure in *Branchinectella media*: implications for Anostraca conservation and systematics"
+  where: "Society of Systematic Biologists 5th Standalone Meeting, UNAM, Mexico"
+  url: ""
+
+- date: "2022"
+  kind: "conference"
+  title: "Conservación de la diversidad de Anostraca (Pancrustacea: Branchiopoda) mediante estudios de conectividad genética a través del paisaje"
+  where: "V Jornadas Científicas del Museo Nacional de Ciencias Naturales, Spain"
+  url: ""
+
+- date: "2021"
+  kind: "conference"
+  title: "Phylogeography of *Branchinectella media* (Schmankewitsch, 1873) (Branchiopoda: Anostraca), a species adapted to hypersaline aquatic habitats"
+  where: "International Society for Salt Lake Research conference, Spain"
+  url: ""
+
+- date: "2021"
+  kind: "conference"
+  title: "Phylogeography in Iberian Anostraca (Crustacea: Branchiopoda) and considerations on their conservation strategies"
+  where: "Society of Wetland Scientists European Chapter Meeting, France"
+  url: ""
+
+- date: "2020"
+  kind: "conference"
+  title: "Actualización de la taxonomía del género *Artemia* y filogeografía de los linajes partenogenéticos de la Península Ibérica"
+  where: "IV Jornadas Científicas del Museo Nacional de Ciencias Naturales, Spain"
+  url: ""

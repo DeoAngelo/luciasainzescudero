@@ -1,0 +1,98 @@
+# ─────────────────────────────────────────────────────────────
+#  PROFILE — who she is. Shown at the top of the home page.
+#  Edit the text after each colon. Keep the quotes if a line
+#  contains a colon (:) or starts with a special character.
+# ─────────────────────────────────────────────────────────────
+
+# Set to true to show a yellow "sample content" bar at the top
+show_sample_notice: false
+
+name: "Lucía Sainz-Escudero"
+# How her name appears in author lists — it gets highlighted in bold
+author_name: "Sainz-Escudero L"
+title: "Postdoctoral Researcher"
+department: "Biology Department"
+affiliation: "Universitat de les Illes Balears"
+affiliation_url: "https://www.uib.eu"
+location: "Mallorca, Spain"
+# Email shown on the site (leave empty to hide the email buttons)
+email: "deliciasluciasainz@gmail.com"
+
+# Upload a square photo to the uploads folder and put its path here,
+# e.g. "uploads/photo.jpg".
+# Leave empty ("") to show her initials instead.
+photo: "uploads/lucia-portrait.jpg"
+
+# Photo & video slideshow at the top of the page. Upload files to the
+# uploads folder and add an entry for each. Portrait (tall) looks best.
+# For a video, add a video line (MP4, short and under ~15 MB); the
+# image line is then optional and shown while the video loads:
+#  - image: "uploads/clip-still.jpg"
+#    video: "uploads/clip.mp4"
+#    caption: ""
+# Leave as [] to show the contour-map graphic instead.
+slideshow:
+  - image: "uploads/field-pond-sampling.jpg"
+    caption: ""
+  - image: "uploads/fairy-shrimps-1-still.jpg"
+    video: "uploads/fairy-shrimps-1.mp4"
+    caption: ""
+  - image: "uploads/sorting-samples.jpg"
+    caption: ""
+  - image: "uploads/hermit-crabs-still.jpg"
+    video: "uploads/hermit-crabs.mp4"
+    caption: ""
+  - image: "uploads/field-wading.jpg"
+    caption: ""
+  - image: "uploads/fairy-shrimps-2-still.jpg"
+    video: "uploads/fairy-shrimps-2.mp4"
+    caption: ""
+
+# A wide photo shown as a full-width band below the About section
+# (leave empty to hide it)
+banner: "uploads/fieldwork-banner.jpg"
+banner_caption: "In the field"
+
+# A PDF of her CV in the uploads folder, e.g. "uploads/cv.pdf" (leave empty to hide the button)
+cv: ""
+
+tagline: "I use genomics to uncover how crustaceans evolve, connect and adapt — from fairy shrimps in temporary ponds to hermit crabs — and how we can protect them."
+
+bio: |
+  I am a zoologist and evolutionary biologist in María Capa's research group at the Universitat de les Illes Balears, where I study the diversity and evolution of hermit crabs and their relatives (Paguroidea) by combining morphological and genomic data. My research centres on microevolution in crustaceans: how environment and landscape shape genetic structure, connectivity and adaptation, and how that knowledge can help protect threatened invertebrates. Before joining UIB, I was a Marie Skłodowska-Curie postdoctoral fellow at Nord University (Norway), working with Joost Raeymaekers and Orly Razgour (University of Exeter) on genomic signatures of climate adaptation in high-latitude fairy shrimps.
+
+  I did my Industrial PhD at the National Museum of Natural Sciences (MNCN-CSIC) and Fundación Global Nature, using molecular taxonomy, phylogeography, landscape genetics and next-generation sequencing to resolve the diversity of freshwater fairy shrimps (Anostraca), describe new taxa and inform the conservation of temporary wetlands. I still collaborate on invertebrate population genomics with groups at MNCN-CSIC and EBD-CSIC. Alongside research, I teach and supervise students, review for journals such as *Hydrobiologia* and *Ecology and Evolution*, and share wetland biodiversity with the public through TV, media and school workshops, work recognised with an Honourable Mention at Spain's 2022 National Youth Awards.
+
+interests:
+  - Population genomics
+  - Landscape & seascape genomics
+  - Phylogeography
+  - Biogeography
+  - Population genetics
+  - Taxonomy
+  - Biodiversity
+  - Crustaceans
+  - Conservation
+  - Zoology
+
+# Degrees, newest first
+education:
+  - degree: "PhD in Science and Technology"
+    institution: "Universidad Internacional Menéndez Pelayo, Spain"
+    year: "2023"
+  - degree: "MSc in Biodiversity in Tropical Areas and its Conservation"
+    institution: "Universidad Internacional Menéndez Pelayo, Spain"
+    year: "2018"
+  - degree: "BSc in Biology"
+    institution: "Universidad de Alcalá, Spain"
+    year: "2016"
+
+# Profile links. Leave any of them empty ("") to hide that link.
+links:
+  google_scholar: "https://scholar.google.com/citations?user=NktKqBQAAAAJ&hl=en"
+  orcid: "https://orcid.org/0000-0001-6152-1270"
+  researchgate: "https://www.researchgate.net/profile/Lucia-Sainz-Escudero"
+  github: ""
+  linkedin: ""
+  bluesky: ""
+  twitter: ""

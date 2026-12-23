@@ -1,0 +1,32 @@
+# ─────────────────────────────────────────────────────────────
+#  GRANTS, FELLOWSHIPS & AWARDS — shown in this order.
+#  Put the newest at the top.
+#  kind: "grant", "fellowship", "project" or "award"
+# ─────────────────────────────────────────────────────────────
+
+#  To add an entry: copy an existing block and paste it at the top,
+#  then change the details.
+
+- title: "FAIRYSCAPE: Climate change in high-latitude fairy shrimps — preventing extinction through landscape genomics and ecological niche modelling"
+  funder: "European Commission, Marie Skłodowska-Curie Postdoctoral Fellowship (101149901)"
+  kind: "fellowship"
+  role: "Fellow at Nord University, Norway (supervisor: Joost Raeymaekers)"
+  amount: "€210,911"
+  years: "2024–2026"
+  url: "https://cordis.europa.eu/project/id/101149901"
+
+- title: "Using genomic markers (SNPs) to determine how landscape affects recolonisation by steppe beetles sensitive to agricultural management"
+  funder: "Comunidad de Madrid (IND2020/AMB-17430)"
+  kind: "project"
+  role: "PI: Mario García-París (CSIC)"
+  amount: ""
+  years: "2020–2023"
+  url: ""
+
+- title: "Las “hadas de los charcos”: landscape genetics and environmental DNA for conserving threatened fairy shrimps (Anostraca) of temporary steppe waters"
+  funder: "Comunidad de Madrid (IND2018/AMB-9692)"
+  kind: "project"
+  role: "Team member · PI: Mario García-París (MNCN-CSIC)"
+  amount: ""
+  years: "2019–2021"
+  url: ""

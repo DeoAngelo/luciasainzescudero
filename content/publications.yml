@@ -1,0 +1,149 @@
+# ─────────────────────────────────────────────────────────────
+#  PUBLICATIONS — newest are shown first automatically (by year).
+#
+#  To add a paper: copy one block (from "- title:" down to the
+#  line before the next "- title:"), paste it at the top, and
+#  change the details. Fields you don't need can be left "".
+#
+#  type: "article", "preprint", "chapter", "thesis", "report" or "popular"
+#  featured: true  → also shown on the home page (pick 2–4)
+#  doi: just the DOI, e.g. "10.1007/s10592-023-01534-1"
+#  url: a link to use when the paper has no DOI
+#  *word* = italics (for species names)
+#  press: news coverage, each with a label and a link
+# ─────────────────────────────────────────────────────────────
+
+- title: "Unveiling the mainland vs. insular variability of the *Eumerus barbarus* species group (Diptera: Syrphidae) in the Western Mediterranean Basin"
+  authors: "Aguado-Aranda P, Ricarte A, Nedeljković Z, Hauser M, Kelso S, Sainz-Escudero L, Skevington JH, Marcos-García MÁ"
+  journal: "Insects"
+  year: 2024
+  details: "15(4): 239"
+  type: "article"
+  featured: false
+  doi: "10.3390/insects15040239"
+  url: ""
+  pdf: ""
+  code: ""
+  data: ""
+  abstract: ""
+  press: []
+
+- title: "Large effective size as determinant of population persistence in Anostraca (Crustacea: Branchiopoda)"
+  authors: "Sainz-Escudero L, Vila M, Perea S, García-París M"
+  journal: "Conservation Genetics"
+  year: 2023
+  details: "24(6): 675–692"
+  type: "article"
+  featured: true
+  doi: "10.1007/s10592-023-01534-1"
+  url: ""
+  pdf: ""
+  code: ""
+  data: ""
+  abstract: ""
+  press: []
+
+- title: "Analyses of head and thorax in Eupomphini (Meloidae) suggest that complex behaviors are not associated to changes in general shape"
+  authors: "González-Ferreiro M, García-París M, Sainz-Escudero L, López-Estrada EK"
+  journal: "Integrative Zoology"
+  year: 2023
+  details: "18(5): 949–957"
+  type: "article"
+  featured: false
+  doi: ""
+  url: ""
+  pdf: ""
+  code: ""
+  data: ""
+  abstract: ""
+  press: []
+
+- title: "Brine shrimps adrift: historical species turnover in Western Mediterranean *Artemia* (Anostraca)"
+  authors: "Sainz-Escudero L, López-Estrada EK, Rodríguez-Flores PC, García-París M"
+  journal: "Biological Invasions"
+  year: 2022
+  details: "24(8): 2477–2498"
+  type: "article"
+  featured: true
+  doi: "10.1007/s10530-022-02779-6"
+  url: ""
+  pdf: ""
+  code: ""
+  data: ""
+  abstract: ""
+  press: []
+
+- title: "Diversity and distribution of Anostraca in temporary ponds in Western Africa with description of a new species of *Streptocephalus* Baird, 1852 (Pancrustacea: Branchiopoda: Streptocephalidae)"
+  authors: "Sainz-Escudero L, Alonso M, Sánchez-Vialas A"
+  journal: "Zootaxa"
+  year: 2022
+  details: "5213(4): 388–412"
+  type: "article"
+  featured: true
+  doi: "10.11646/zootaxa.5213.4.4"
+  url: ""
+  pdf: ""
+  code: ""
+  data: ""
+  abstract: ""
+  press: []
+
+- title: "Settling taxonomic and nomenclatural problems in brine shrimps, *Artemia* (Crustacea: Branchiopoda: Anostraca), by integrating mitogenomics, marker discordances and nomenclature rules"
+  authors: "Sainz-Escudero L, López-Estrada EK, Rodríguez-Flores PC, García-París M"
+  journal: "PeerJ"
+  year: 2021
+  details: "9: e10865"
+  type: "article"
+  featured: true
+  doi: "10.7717/peerj.10865"
+  url: ""
+  pdf: ""
+  code: ""
+  data: ""
+  abstract: ""
+  press: []
+
+- title: "Nuevas localizaciones de Anostraca (Crustacea: Branchiopoda) en el oeste de la Península Ibérica y consideraciones sobre su estado de conservación"
+  authors: "Sainz-Escudero L, García-París M, Sánchez-Vialas A, Rosas Ramos N, Rodríguez-Flores PC"
+  journal: "Heteropterus Revista de Entomología"
+  year: 2021
+  details: "21(1): 55–77"
+  type: "article"
+  featured: false
+  doi: ""
+  url: "https://heteropterus.org/en/HREarticles?vid=35"
+  pdf: ""
+  code: ""
+  data: ""
+  abstract: ""
+  press: []
+
+- title: "First record of *Branchinectella media* (Schmankewitsch, 1873) (Branchiopoda, Anostraca) in Romania"
+  authors: "Sainz-Escudero L, Stănescu F, Rodríguez-Flores PC, García-París M"
+  journal: "Crustaceana"
+  year: 2019
+  details: "92(10): 1231–1247"
+  type: "article"
+  featured: false
+  doi: "10.1163/15685403-00003936"
+  url: ""
+  pdf: ""
+  code: ""
+  data: ""
+  abstract: ""
+  press: []
+
+- title: "Una cicindela abundante actualmente en zonas áridas alteradas de Aragón (España)"
+  authors: "Quesada Sanz N, González Miguéns R, Sainz-Escudero L, García-París M"
+  journal: "Boletín de la Sociedad Entomológica Aragonesa (S.E.A.)"
+  year: 2017
+  details: "61: 75–78"
+  type: "popular"
+  featured: false
+  doi: ""
+  url: ""
+  pdf: ""
+  code: ""
+  data: ""
+  abstract: ""
+  press: []

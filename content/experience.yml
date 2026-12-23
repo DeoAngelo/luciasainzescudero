@@ -1,0 +1,55 @@
+# ─────────────────────────────────────────────────────────────
+#  POSITIONS & AFFILIATIONS — the experience timeline.
+#  Shown in this order, so put the current position at the top.
+#  For a current position write end: "Present".
+# ─────────────────────────────────────────────────────────────
+
+#  To add an entry: copy an existing block (from "- role:" down)
+#  and paste it above or below, then change the details.
+# - role: "Postdoctoral Researcher"
+#   organisation: "University of Example"
+#   url: "https://www.example.org"
+#   place: "Bergen, Norway"
+#   start: "2023"
+#   end: "Present"
+#   description: "Seascape genomics of coastal fishes, combining genome-wide data with ocean circulation models."
+
+- role: "Postdoctoral Researcher (Postdoc Talent contract)"
+  organisation: "Universitat de les Illes Balears"
+  url: "https://www.uib.eu"
+  place: "Mallorca, Spain"
+  start: "2026"
+  end: "Present"
+  description: "Department of Biology."
+
+- role: "Marie Skłodowska-Curie Postdoctoral Researcher"
+  organisation: "Nord University"
+  url: "https://www.nord.no/en"
+  place: "Norway"
+  start: "2024"
+  end: "2026"
+  description: ""
+
+- role: "Research Assistant"
+  organisation: "Consejo Superior de Investigaciones Científicas (CSIC)"
+  url: "https://www.csic.es/en"
+  place: "Spain"
+  start: "2022"
+  end: "2023"
+  description: ""
+
+- role: "Predoctoral Researcher"
+  organisation: "Fundación Global Nature"
+  url: "https://fundacionglobalnature.org"
+  place: "Spain"
+  start: "2019"
+  end: "2022"
+  description: ""
+
+- role: "Technician"
+  organisation: "DYPSA"
+  url: ""
+  place: "Spain"
+  start: "2018"
+  end: "2019"
+  description: ""

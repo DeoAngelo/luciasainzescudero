@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────────────
+#  RESEARCH THEMES — the "Research" section on the home page.
+#  Each theme starts with "- title:". They show in this order.
+#  status: "current", "past", or "" for no label
+#  image: a photo in the uploads folder, e.g. "uploads/field1.jpg"
+# ─────────────────────────────────────────────────────────────
+
+- title: "FAIRYSCAPE: fairy shrimps in a warming north"
+  status: ""
+  summary: "In my Marie Skłodowska-Curie project at Nord University (Norway), I combined landscape genomics with ecological niche modelling to assess how vulnerable two northern European fairy shrimps, *Branchinecta paludosa* and *Polyartemia forcipata*, are to climate change, looking for warm- and cold-adapted populations and the connectivity that could allow evolutionary rescue."
+  keywords: ["landscape genomics", "niche modelling", "climate change"]
+  image: ""
+
+- title: "Landscape genomics of fairy shrimps"
+  status: ""
+  summary: "Fairy shrimps live in scattered temporary ponds and can only disperse passively. Using genome-wide SNP data, I study how land cover and natural areas shape gene flow between populations, how large their effective population sizes are, and what that means for whether they persist."
+  keywords: ["SNPs", "gene flow", "effective population size"]
+  image: ""
+- title: "Brine shrimps: systematics, invasions and conservation"
+  status: ""
+  summary: "By combining mitogenomics, nuclear markers and nomenclature rules, I helped clarify the evolutionary lineages and correct names within *Artemia*. I also reconstruct how native Mediterranean brine shrimps have been replaced by introduced species in salterns, and what is needed to conserve them."
+  keywords: ["Artemia", "mitogenomics", "invasive species", "salterns"]
+  image: ""
+
+- title: "Biodiversity of temporary ponds"
+  status: ""
+  summary: "Field surveys of ephemeral waters from the Iberian Peninsula to Romania and Senegal, documenting where large branchiopods live. This work has included first national records and the description of a new species, *Streptocephalus wolof*."
+  keywords: ["taxonomy", "new species", "biogeography", "fieldwork"]
+  image: ""
