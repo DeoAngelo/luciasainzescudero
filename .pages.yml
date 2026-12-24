@@ -1,0 +1,142 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: profile
+    label: Profile & About
+    type: file
+    path: content/profile.yml
+    fields:
+      - { name: show_sample_notice, label: Show the yellow "sample content" bar, type: boolean }
+      - { name: name, label: Full name, type: string, required: true }
+      - { name: author_name, label: Name as it appears in author lists, type: string, description: 'e.g. "Sainz-Escudero L" — shown in bold in publications' }
+      - { name: title, label: Position, type: string }
+      - { name: department, type: string }
+      - { name: affiliation, label: Institution, type: string }
+      - { name: affiliation_url, label: Institution website, type: string }
+      - { name: location, type: string }
+      - { name: email, type: string }
+      - { name: photo, label: Profile photo (square), type: image }
+      - name: slideshow
+        label: Slideshow photos (top of page)
+        type: object
+        list: true
+        description: 'Tall (portrait) photos look best. Drag to reorder.'
+        fields:
+          - { name: image, label: Photo (or the still shown before a video loads), type: image }
+          - { name: video, label: Video (optional, MP4), type: file, description: 'Short clips work best: under 30 seconds and under 15 MB. Videos play muted.' }
+          - { name: caption, label: Caption (optional), type: string }
+      - { name: banner, label: Wide fieldwork photo (below About), type: image }
+      - { name: banner_caption, label: Caption for the wide photo, type: string }
+      - { name: cv, label: CV (PDF), type: file }
+      - { name: tagline, label: One-sentence summary, type: text }
+      - { name: bio, label: About text, type: text, description: 'Leave an empty line between paragraphs. Links: [text](https://...)' }
+      - { name: interests, label: Research interests, type: string, list: true }
+      - name: education
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{degree}" } }
+        fields:
+          - { name: degree, type: string }
+          - { name: institution, type: string }
+          - { name: year, type: string }
+      - name: links
+        label: Profile links (leave empty to hide)
+        type: object
+        fields:
+          - { name: google_scholar, label: Google Scholar, type: string }
+          - { name: orcid, label: ORCID, type: string }
+          - { name: researchgate, label: ResearchGate, type: string }
+          - { name: github, label: GitHub, type: string }
+          - { name: linkedin, label: LinkedIn, type: string }
+          - { name: bluesky, label: Bluesky, type: string }
+          - { name: twitter, label: X / Twitter, type: string }
+
+  - name: publications
+    label: Publications
+    type: file
+    path: content/publications.yml
+    list: { collapsible: { collapsed: true, summary: "{year} — {title}" } }
+    fields:
+      - { name: title, type: string, required: true, description: 'Put species names between *stars* for italics' }
+      - { name: authors, type: string, description: 'e.g. "Sainz-Escudero L, García-París M"' }
+      - { name: journal, label: Journal / venue, type: string }
+      - { name: year, type: number }
+      - { name: details, label: Volume, issue, pages, type: string, description: 'e.g. "24(6): 675–692"' }
+      - { name: type, type: select, options: { values: [article, preprint, chapter, thesis, report, popular] } }
+      - { name: featured, label: Show on home page, type: boolean }
+      - { name: doi, label: DOI, type: string, description: 'Just the DOI, e.g. 10.1007/s10592-023-01534-1' }
+      - { name: url, label: Link (if there is no DOI), type: string }
+      - { name: pdf, label: PDF, type: file }
+      - { name: code, label: Code link, type: string }
+      - { name: data, label: Data link, type: string }
+      - { name: abstract, type: text }
+      - name: press
+        label: Press coverage
+        type: object
+        list: true
+        fields:
+          - { name: label, type: string }
+          - { name: url, label: Link, type: string }
+
+  - name: research
+    label: Research themes
+    type: file
+    path: content/research.yml
+    list: { collapsible: { collapsed: true, summary: "{title}" } }
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: status, type: select, description: 'Leave empty to show no label', options: { values: [current, past] } }
+      - { name: summary, type: text }
+      - { name: keywords, type: string, list: true }
+      - { name: image, label: Image (optional), type: image }
+
+  - name: grants
+    label: Grants & awards
+    type: file
+    path: content/grants.yml
+    list: { collapsible: { collapsed: true, summary: "{years} — {title}" } }
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: funder, label: Funder / awarded by, type: string }
+      - { name: kind, type: select, options: { values: [grant, fellowship, project, award] } }
+      - { name: role, type: string }
+      - { name: amount, type: string }
+      - { name: years, type: string, description: 'e.g. 2025–2027' }
+      - { name: url, label: Link, type: string }
+
+  - name: experience
+    label: Positions & affiliations
+    type: file
+    path: content/experience.yml
+    list: { collapsible: { collapsed: true, summary: "{start}–{end} {role}" } }
+    fields:
+      - { name: role, type: string, required: true }
+      - { name: organisation, type: string }
+      - { name: url, label: Organisation website, type: string }
+      - { name: place, type: string }
+      - { name: start, type: string }
+      - { name: end, type: string, description: 'Write "Present" for a current position' }
+      - { name: description, type: text }
+
+  - name: engagements
+    label: Talks, teaching & engagement
+    type: file
+    path: content/engagements.yml
+    list: { collapsible: { collapsed: true, summary: "{date} {title}" } }
+    fields:
+      - { name: date, type: string, description: 'YYYY-MM-DD, YYYY-MM or just YYYY' }
+      - { name: kind, type: select, options: { values: [conference, talk, poster, teaching, outreach, fieldwork, review, service] } }
+      - { name: title, type: string, required: true }
+      - { name: where, type: string }
+      - { name: url, label: Link, type: string }
+
+  - name: news
+    label: News
+    type: file
+    path: content/news.yml
+    list: { collapsible: { collapsed: true, summary: "{date} {text}" } }
+    fields:
+      - { name: date, type: string, description: 'YYYY-MM-DD, YYYY-MM or just YYYY' }
+      - { name: text, type: text, required: true }
+      - { name: url, label: Link, type: string }
